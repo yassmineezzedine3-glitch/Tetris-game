@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  
+  --color-slate-950: #0F172A;
+  --color-slate-900: #0F172A; /* Design uses this for body */
+  --color-slate-800: #1E293B; /* Design card/header bg */
+  --color-slate-700: #334155; /* Design border bg */
+  --color-slate-400: #94A3B8; /* Design secondary text */
+  --color-slate-100: #F1F5F9; /* Design primary text */
+  --color-sky-400: #38BDF8;   /* Design accent */
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}

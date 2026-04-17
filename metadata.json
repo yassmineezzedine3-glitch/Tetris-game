@@ -1,0 +1,6 @@
+{
+  "name": "Neon Tetris",
+  "description": "A high-fidelity Tetris game with glowing neon blocks and a progressive level system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
